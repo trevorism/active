@@ -15,7 +15,8 @@ describe("App.vue", () => {
 
         expect(wrapper.text()).contains("Apps");
         expect(wrapper.text()).contains("Articles");
-        expect(wrapper.text()).contains("Contact");
+        expect(wrapper.text()).contains("Docs");
+        expect(wrapper.text()).contains("Pricing");
     });
 
     it("contains headers for each section", () => {
