@@ -1,6 +1,9 @@
 runtime: java25
 service: active
 entrypoint: java -jar active-all.jar
+automatic_scaling:
+  max_concurrent_requests: 80
+  target_throughput_utilization: 0.8
 handlers:
   - url: /.*
     secure: always
