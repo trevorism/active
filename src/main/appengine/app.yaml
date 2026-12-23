@@ -1,6 +1,7 @@
 runtime: java25
 service: active
 entrypoint: java -jar active-all.jar
+instance_class: F2
 automatic_scaling:
   max_concurrent_requests: 80
   target_throughput_utilization: 0.8
