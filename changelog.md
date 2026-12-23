@@ -3,6 +3,8 @@
 Serve a full dashboard load from one instance: each instance accepts up to 80 concurrent requests and App Engine starts
 another only past 64, above the roughly 60 calls one dashboard view makes. Before, a view spread across four new
 instances, each a cold start billed for at least 15 minutes, and most calls waited over 9 seconds.
+secure-http-utils 3.4.0 shares one app token per instance, so a full view fetches one token instead of one per
+concurrent call.
 
 ## 1.3.0
 
