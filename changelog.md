@@ -1,3 +1,9 @@
+## 1.5.0
+
+Use micronaut-security-utils 4.1.0: a request whose token arrives while a cold instance is still loading the published
+key set waits for it instead of being rejected with 401. Start from a JDK AOT cache trained at deploy time and compile
+with C1 only, so a cold instance is ready in about half the time without a burst of compilation memory.
+
 ## 1.4.0
 
 Serve a full dashboard load from one instance: each instance accepts up to 80 concurrent requests and App Engine starts
